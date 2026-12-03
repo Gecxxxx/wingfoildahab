@@ -1,0 +1,373 @@
+.seo-copy {
+  --training-gutter: clamp(16px, 3vw, 40px);
+  --training-width: min(1180px, calc(100% - 2 * var(--training-gutter)));
+  --training-gap: clamp(24px, 4vw, 48px);
+  --training-section-space: clamp(36px, 4vw, 58px);
+  --training-cta-padding: clamp(24px, 3.5vw, 48px);
+}
+
+.seo-copy :is(.training-hero__content, .training-body) {
+  width: var(--training-width);
+  max-width: none;
+  margin-inline: auto;
+}
+
+.seo-copy .training-body {
+  padding: 20px 0 60px;
+  overflow-wrap: anywhere;
+}
+
+.seo-copy .training-hero {
+  min-height: clamp(560px, 76vh, 760px);
+  min-height: clamp(560px, 76svh, 760px);
+}
+
+.seo-copy .training-hero__media img {
+  display: block;
+  height: 100%;
+}
+
+.seo-copy .training-hero__content {
+  padding: 48px 0 clamp(40px, 6vw, 78px);
+}
+
+.seo-copy .training-hero .article-back {
+  margin-bottom: clamp(28px, 7vh, 72px);
+}
+
+.seo-copy .seo-breadcrumbs {
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+
+.seo-copy .seo-toc {
+  top: 86px;
+  margin: 0;
+  padding: 8px 0;
+  background: #f5f3ee;
+  border-block: 1px solid #ddd7cd !important;
+  overflow-x: auto;
+}
+
+.seo-copy :target {
+  scroll-margin-top: 150px;
+}
+
+.seo-copy .training-body > .training-section {
+  margin-block: 0 !important;
+  padding-block: var(--training-section-space) !important;
+}
+
+.seo-copy :is(.stage-one-more__grid, .stage-two-more__grid, .stage-three__grid, .flight-priority__grid) {
+  padding-inline: 0;
+}
+
+.seo-copy .formula-block__content,
+.seo-copy .stage-one-more__content {
+  padding-inline: 0;
+}
+
+.seo-copy .stage-one-block__notes {
+  padding-inline: 0;
+}
+
+.seo-copy :is(.stage-two-more__visual, .stage-three__visual) > p {
+  margin-inline: 0;
+}
+
+.seo-copy .training-body > .closing-photo {
+  padding-inline: 0;
+}
+
+.seo-copy .closing-photo img {
+  max-height: none;
+}
+
+.seo-copy .safety-notes__photos,
+.seo-copy .contact-panel__photos {
+  margin-top: 0;
+}
+
+.seo-copy :is(.seo-mid-cta, .article-cta) {
+  gap: 20px;
+  padding: var(--training-cta-padding);
+}
+
+.seo-copy .article-cta {
+  position: static;
+  width: 100% !important;
+  translate: none;
+}
+
+/* The headings and rows share the same column tracks on wide screens. */
+.seo-copy .timeline-block {
+  --timeline-columns: minmax(0, 1.35fr) minmax(0, 1.04fr) minmax(0, .9fr) minmax(0, .7fr) minmax(0, 1.15fr);
+}
+
+.seo-copy .timeline-block__head {
+  padding: 0 0 20px !important;
+}
+
+.seo-copy .timeline-table-head,
+.seo-copy .timeline-row {
+  display: grid !important;
+  grid-template-columns: var(--timeline-columns) !important;
+  align-items: center;
+}
+
+.seo-copy .timeline-table-head {
+  border-bottom: 1px solid #888;
+  padding-bottom: 12px;
+}
+
+.seo-copy .timeline-table-head strong {
+  padding-inline: 14px;
+  font-size: 12px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+.seo-copy .timeline-list {
+  display: block;
+  background: transparent;
+}
+
+.seo-copy .timeline-row {
+  margin: 0;
+  min-height: 0 !important;
+  border: 0;
+  border-bottom: 1px solid #c8c3ba;
+  background: transparent;
+  padding-block: 10px;
+}
+
+.seo-copy .timeline-row > img {
+  grid-area: auto;
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.seo-copy .timeline-row__stage {
+  display: contents;
+}
+
+.seo-copy :is(.timeline-row__stage h3, .timeline-row__stage p, .timeline-row__time, .timeline-row__result) {
+  grid-area: auto !important;
+  width: auto;
+  margin: 0;
+  padding: 12px 14px !important;
+  border: 0;
+}
+
+.seo-copy .timeline-row__stage h3 {
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+.seo-copy :is(.timeline-row__stage p, .timeline-row__result, .timeline-row__time) {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.seo-copy .timeline-caption {
+  max-width: none;
+  padding: 0;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .seo-copy .seo-toc {
+    position: static;
+  }
+
+  .seo-copy :target {
+    scroll-margin-top: 88px;
+  }
+
+  .seo-copy .timeline-table-head {
+    display: none !important;
+  }
+
+  .seo-copy .timeline-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .seo-copy .timeline-row {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 0 0 16px;
+  }
+
+  .seo-copy .timeline-row > img {
+    margin-bottom: 4px;
+  }
+
+  .seo-copy :is(.timeline-row__stage h3, .timeline-row__stage p, .timeline-row__time, .timeline-row__result) {
+    padding: 0 !important;
+  }
+
+  .seo-copy :is(.formula-block, .stage-one-block__grid, .stage-two-block__grid,
+    .stage-one-more__grid, .stage-two-more__grid, .stage-three__grid,
+    .flight-priority__grid, .equipment-guide__grid, .easy-start__grid, .seo-format) {
+    display: flex !important;
+    flex-direction: column;
+    gap: var(--training-gap) !important;
+  }
+
+  .seo-copy :is(.formula-block__content, .stage-one-more__content, .stage-two-more__content,
+    .stage-three__content, .equipment-guide__content) {
+    order: -1;
+    padding: 0;
+  }
+
+  .seo-copy .stage-one-block__notes {
+    order: 1;
+  }
+
+  .seo-copy :is(.formula-block__media, .formula-block__media img) {
+    min-height: 0;
+    max-height: none;
+  }
+
+  .seo-copy :is(.training-section figure img, .seo-format > img) {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none;
+  }
+
+  .seo-copy :is(.stage-one-block__pair, .stage-two-block__photos, .stage-two-more__visual figure,
+    .stage-three__visual figure, .flight-priority__visual, .easy-start__visual,
+    .safety-notes__photos, .contact-panel__photos) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    align-items: start;
+  }
+
+  .seo-copy .stage-one-more__collage {
+    grid-template-rows: auto;
+    align-items: start;
+  }
+
+  .seo-copy .equipment-guide__visual img {
+    width: min(100%, 420px);
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .seo-copy {
+    --training-section-space: 28px;
+    --training-cta-padding: 20px;
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+
+  .seo-copy .training-hero {
+    min-height: clamp(390px, 64vh, 550px);
+    min-height: clamp(390px, 64svh, 550px);
+  }
+
+  .seo-copy .training-hero__shade {
+    background: linear-gradient(180deg, transparent 15%, rgba(0, 0, 0, .82)) !important;
+  }
+
+  .seo-copy .training-hero__content {
+    padding-block: 40px 32px;
+  }
+
+  .seo-copy .training-hero h1 {
+    font-size: clamp(32px, 9vw, 52px) !important;
+    overflow-wrap: anywhere;
+  }
+
+  .seo-copy .training-body {
+    padding-block: 14px 32px;
+  }
+
+  .seo-copy .training-body :is(.training-section h2, .seo-format h2, .seo-faq h2, .article-cta h2) {
+    font-size: clamp(26px, 7.4vw, 36px) !important;
+  }
+
+  .seo-copy .timeline-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .seo-copy .timeline-row > img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .seo-copy :is(.stage-one-block__pair, .stage-one-more__collage, .stage-two-block__photos,
+    .stage-two-more__visual figure, .stage-three__visual figure, .flight-priority__visual,
+    .easy-start__visual, .safety-notes__photos, .contact-panel__photos) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .seo-copy .stage-one-more__collage img:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .seo-copy :is(.seo-format, .seo-faq) {
+    padding-block: var(--training-section-space) !important;
+  }
+
+  .seo-copy .seo-faq details {
+    padding-inline: 16px;
+  }
+
+  .seo-copy .seo-faq summary {
+    padding: 14px 0;
+    font-size: 17px;
+  }
+
+  .seo-copy .seo-format__links a {
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+  }
+
+  .seo-copy .seo-mid-cta {
+    display: block;
+  }
+
+  .seo-copy .seo-mid-cta a {
+    width: 100%;
+    margin-top: 16px;
+    padding-inline: 12px;
+    text-align: center;
+  }
+
+  .seo-copy .contact-panel__button {
+    min-height: 64px;
+    padding-block: 10px;
+  }
+
+  .seo-copy .vf-booking-widget {
+    display: none;
+  }
+
+  .seo-copy .seo-mobile-cta {
+    position: fixed;
+    inset-inline: var(--training-gutter);
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    z-index: 50;
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding-inline: 12px;
+    background: #ef642d;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 800;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .24);
+  }
+}
