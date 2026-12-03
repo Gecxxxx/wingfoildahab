@@ -26,6 +26,7 @@
     if (!service) return;
     sessionStorage.setItem('vfBookingService', service);
     document.querySelectorAll('.remain-form form').forEach(form => {
+      if (form.hasAttribute('data-own-service')) return;
       let input = form.elements.service;
       if (!input) {
         input = document.createElement('input');
@@ -48,7 +49,7 @@
     const success = form.querySelector('.remain-success');
     const button = form.querySelector('[type="submit"],button:not([type])');
 
-    if (!form.querySelector('.remain-selection')) {
+    if (!form.hasAttribute('data-own-service') && !form.querySelector('.remain-selection')) {
       const summary = document.createElement('p');
       summary.className = 'remain-selection';
       summary.hidden = true;
@@ -121,7 +122,9 @@
       try {
         const data = Object.fromEntries(new FormData(form));
         const leadPage = new URL(location.href);
-        if (data.service) leadPage.searchParams.set('request', data.service);
+        if (data.service && !form.hasAttribute('data-own-service')) {
+          leadPage.searchParams.set('request', data.service);
+        }
         const response = await fetch(`${API_BASE}/api/lead`, {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
@@ -135,7 +138,7 @@
         }
         window.ym?.(102297934, 'reachGoal', 'lead_sent');
         form.reset();
-        setService(serviceFromPage());
+        if (!form.hasAttribute('data-own-service')) setService(serviceFromPage());
       } catch {
         if (success) {
           success.textContent = isRussian()
