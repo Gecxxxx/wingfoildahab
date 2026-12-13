@@ -21,7 +21,7 @@
         <div class="dahab-info">
           <p>Dahab is a unique place of winds, the capital of wingfoil and other water sports. It is a small and beautiful resort town located <b>one hour drive from Sharm El Sheikh airport, Egypt.</b></p>
           <p>Our wingfoil center “Vetratoria” is a school and sports club where you will discover the world of a new water sport, learn new skills and expand your abilities. You can enjoy ideal conditions for riding: stable wind regardless of the season, smooth water <b>in the closed Lagoon</b> and the windier <b>Speed Zone</b>, as well as measured <b>waves in the open sea zone</b>, warm sun and a friendly atmosphere.</p>
-          <p>We have three lifeboats and provide a rescue phone for going out on the waves in the open sea zone.</p>
+          <p>We have four rescue boats and provide a rescue phone for going out on the waves in the open sea zone.</p>
           <p>You will have at your disposal the latest equipment and a wide selection of boards, wings and hydrofoils from the renowned Italian brand <span class="dahab-orange"><b>Roberto Ricci Designs (RRD)</b></span></p>
           <div class="dahab-divider"></div>
           <p>Our wingfoil center “Vetratoria” is the first officially licensed wingfoil center in Egypt, Sinai.<br>We are also the official test center for <b>RRD</b> wingfoil equipment.</p>

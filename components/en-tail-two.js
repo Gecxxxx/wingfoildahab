@@ -9,6 +9,7 @@
     ['tirana','Tirana','TIRANA DAHAB RESORT →','Tirana Dahab is a four-star resort with a 650-meter sandy beach on the Red Sea, three kilometers from central Dahab. Guests can enjoy a pool, modern rooms, restaurants and spa services.','hotel-05.webp','https://www.booking.com/hotel/eg/coralia-club-dahab.html']
   ];
   const faq=[
+    ['What happens if there is no wind, and when do I pay?','<p>If there isn’t enough wind, you can cancel your lesson free of charge. We don’t take advance payments. At the end of your stay, you pay for the lessons you took and the rental days you used.</p>'],
     ['What should I <em>bring with me</em>?','<ul><li><b>Wetsuit:</b> close-fitting and comfortable for movement.</li><li><b>Water shoes:</b> protection and comfort around stones and reefs.</li><li><b>Gloves:</b> useful for protecting your hands.</li><li>Swimwear, a hat and high-SPF sunscreen.</li></ul>'],
     ['Where can I <em>eat and relax</em>?','<p>Dahab has many restaurants and cafés. You can eat at the beach bar near the station or order delivery.</p>'],
     ['Are there any <em>restrictions</em>?','<p>Training is suitable for most people from around 10 to 60+ years old. The main requirements are motivation and a basic level of physical activity.</p>'],
